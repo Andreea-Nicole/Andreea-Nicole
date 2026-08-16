@@ -3,8 +3,10 @@
 Software engineering student at McGill University (2024 - present)
 
 ## Professional Experience
-### DevOps Developer Intern @ Ericsson (May 2026 - Present)
-### Software Developer Intern @ Rogue Research (May 2025 - August 2025)
+DevOps Developer Intern @ Ericsson (May 2026 - Present)
+  Skills: Kubernetes, Helm, Azure, Terraform, GitLab CI/CD
+Software Developer Intern @ Rogue Research (May 2025 - August 2025)
+  Skills: Objective-C, C++, Python
 
 # Projects
 * Note: some code for academic projects not available due to course policies
@@ -13,7 +15,7 @@ Software engineering student at McGill University (2024 - present)
 C/C++, STM32
 Developed embedded flight-computer software for a student rocket.
 
-### OS Programming Projects - Operating Systems course
+### OS Programming Projects - ECSE 427
 C
 Implemented a shell, process scheduling, and demand paging across three assignments.
 
@@ -35,13 +37,14 @@ Implemented Conway's Game of Life on a simulated ARM CPU.
 Project completed through the McGill AI Society's MAIS202 program.  
 [GitHub repository](https://github.com/Andreea-Nicole/MAIS202-Project)
 
-
-## In progress
-
 ### CLI Video Player
 C++ command-line video player
 [GitHub repository](https://github.com/Andreea-Nicole/cli-video-player)
 
+### Quantitative Finance CEGEP Project
+Python
+Compared mathematical models in quantitative finance and performed Monte Carlo simulations.
 
-
-
+### Python Chess Game
+Python, Tkinter
+Developed a functional chess game with a graphical interface.
