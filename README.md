@@ -17,29 +17,29 @@ Software Engineering student at McGill University (2024–present)
 ## Projects
 
 ### Flight Computer Software Lead · McGill Rocket Team
-**C/C++ · STM32**
+*C/C++ · STM32*
 
 Developed embedded flight-computer software for a student rocket.
 
 ### OS Programming Projects · ECSE 427
-**C**
+*C*
 
 Implemented a shell, process scheduling, and demand paging across three assignments.
 
 ### Fashion Store Web Application
-**Java · React** · *Team project*
+*Java · React · Team project*
 
 Developed a fashion store platform.  
 [GitHub repository](#)
 
 ### Cheese Facility Management App
-**Java · Umple · Gherkin**
+*Java · Umple · Gherkin · Team project*
 
 Developed and tested a team-based Java application for managing a cheese facility.  
 [GitHub repository](#)
 
 ### Conway's Game of Life
-**C · ARM Assembly**
+*C · ARM Assembly*
 
 Implemented Conway's Game of Life on a simulated ARM CPU.
 
@@ -48,17 +48,17 @@ Project completed through the McGill AI Society's MAIS202 program.
 [GitHub repository](#)
 
 ### CLI Video Player
-**C++**
+*C++*
 
 Command-line video player.  
 [GitHub repository](#)
 
 ### Quantitative Finance CEGEP Project
-**Python**
+*Python*
 
 Compared mathematical models in quantitative finance and performed Monte Carlo simulations.
 
 ### Python Chess Game
-**Python · Tkinter**
+*Python · Tkinter*
 
 Developed a functional chess game with a graphical interface.
