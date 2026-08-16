@@ -9,10 +9,14 @@ Software Engineering student at McGill University (2024–present)
 
 *Kubernetes · Helm · Azure · Terraform · GitLab CI/CD*
 
+Developed and improved CI/CD and Kubernetes deployment workflows.
+
 ### Software Developer Intern · Rogue Research
 **May 2025 – August 2025**
 
 *Objective-C · C++ · Python*
+
+Developed software and testing tools for neuronavigation systems.
 
 ## Projects
 
@@ -44,13 +48,15 @@ Developed and tested a team-based Java application for managing a cheese facilit
 Implemented Conway's Game of Life on a simulated ARM CPU.
 
 ### MAIS202 Project
+*Python*
+
 Project completed through the McGill AI Society's MAIS202 program.  
 [GitHub repository](#)
 
 ### CLI Video Player
 *C++*
 
-Command-line video player.  
+Developed a command-line video player.  
 [GitHub repository](#)
 
 ### Quantitative Finance CEGEP Project
