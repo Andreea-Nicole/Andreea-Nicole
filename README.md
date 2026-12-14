@@ -25,6 +25,19 @@ Developed software and testing tools for neuronavigation systems.
 
 Developed embedded flight-computer software for a student rocket.
 
+### Requirements Engineering Project and Assignments · ECSE 326
+
+Developed software documents including user stories, jUCMNav models, elicitation proposal and outcome, and system requirements specification.
+
+### TCP data collector · ECSE 316
+*Python*
+
+Built a TCP client-server system with custom message framing and reliable data transmission.
+
+### Wireshark Packet Analysis · ECSE 316
+
+Investigated TCP reliability, flow control and congestion-control behaviour using Wireshark.
+
 ### OS Programming Projects · ECSE 427
 *C*
 
