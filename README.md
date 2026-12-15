@@ -5,7 +5,7 @@ Software Engineering student at McGill University (2024–present)
 ## Professional Experience
 
 ### DevOps Developer Intern · Ericsson
-**May 2026 – December 2028**
+**May 2026 – December 2026**
 
 *Kubernetes · Helm · Azure · Terraform · GitLab CI/CD*
 
